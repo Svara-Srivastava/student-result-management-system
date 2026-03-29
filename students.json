@@ -1,0 +1,122 @@
+[
+    {
+        "name": "Rahul Sharma",
+        "roll": "2200001",
+        "marks": [
+            {
+                "subject": "Mathematics",
+                "marks": 85
+            },
+            {
+                "subject": "Physics",
+                "marks": 72
+            },
+            {
+                "subject": "Chemistry",
+                "marks": 68
+            },
+            {
+                "subject": "Computer Science",
+                "marks": 91
+            },
+            {
+                "subject": "English",
+                "marks": 76
+            }
+        ],
+        "total": 392,
+        "percentage": 78.4,
+        "grade": "A  (Excellent)",
+        "date_added": "28-03-2026 14:30"
+    },
+    {
+        "name": "Priya Singh",
+        "roll": "2200002",
+        "marks": [
+            {
+                "subject": "Mathematics",
+                "marks": 55
+            },
+            {
+                "subject": "Physics",
+                "marks": 60
+            },
+            {
+                "subject": "Chemistry",
+                "marks": 58
+            },
+            {
+                "subject": "Computer Science",
+                "marks": 70
+            },
+            {
+                "subject": "English",
+                "marks": 65
+            }
+        ],
+        "total": 308,
+        "percentage": 61.6,
+        "grade": "B  (Good)",
+        "date_added": "28-03-2026 14:35"
+    },
+    {
+        "name": "Avika",
+        "roll": "1",
+        "marks": [
+            {
+                "subject": "Mathematics",
+                "marks": 90.0
+            },
+            {
+                "subject": "Physics",
+                "marks": 90.0
+            },
+            {
+                "subject": "Chemistry",
+                "marks": 90.0
+            },
+            {
+                "subject": "Computer Science",
+                "marks": 90.0
+            },
+            {
+                "subject": "English",
+                "marks": 90.0
+            }
+        ],
+        "total": 450.0,
+        "percentage": 90.0,
+        "grade": "A+ (Outstanding)",
+        "date_added": "29-03-2026 17:25"
+    },
+    {
+        "name": "Aman",
+        "roll": "2",
+        "marks": [
+            {
+                "subject": "Mathematics",
+                "marks": 70.0
+            },
+            {
+                "subject": "Physics",
+                "marks": 70.0
+            },
+            {
+                "subject": "Chemistry",
+                "marks": 70.0
+            },
+            {
+                "subject": "Computer Science",
+                "marks": 70.0
+            },
+            {
+                "subject": "English",
+                "marks": 70.0
+            }
+        ],
+        "total": 350.0,
+        "percentage": 70.0,
+        "grade": "B  (Good)",
+        "date_added": "29-03-2026 17:26"
+    }
+]
