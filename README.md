@@ -101,6 +101,6 @@ student-result-management-system/
 
 ## Author
 
-- **Your Name**
+- **Svara Srivastava**
 - B.Tech Computer Science Engineering
 - AKTU Affiliated College
